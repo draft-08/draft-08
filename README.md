@@ -1,16 +1,28 @@
-## Hi there 👋
+### Hi there 👋
+I'm Draft, a Junior Developer based in Madrid, Spain.
 
-<!--
-**draft-08/draft-08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I like to work mostly on backend stuff and doing small scripts on python to automate different tasks.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools & Tech
+Java · Kotlin · JavaScript · Python
+
+Microsoft Azure
+
+---
+
+### Currently focused in...
+Learning C
+
+An automation game about space exploration where you exploit resources
+from different planets for the "progress of humanity"
+
+---
+
+### A bit about me
+**·** 🐈 Cat lover
+
+**·** My favourite games are Minecraft (Mostly tech modpacks) and Subnautica
+
+**·** Starting at 42Madrid on February!
